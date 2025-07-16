@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(claude mcp add:*)",
+      "Bash(npm run type-check:*)",
+      "Bash(find:*)"
+    ],
+    "deny": []
+  }
+}

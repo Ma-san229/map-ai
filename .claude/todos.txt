@@ -1,0 +1,58 @@
+# Terra Talk Development Todos
+
+## High Priority
+- [ ] Implement Geography Agent with Mastra framework
+- [ ] Create MapBox layer switching component  
+- [ ] Set up Zustand state management for map context
+- [ ] Implement circle drawing functionality with mapbox-gl-draw-circle
+- [ ] Create Supabase authentication flow
+- [ ] Set up protected route middleware
+
+## Medium Priority  
+- [ ] Implement GSI aerial imagery proxy with Cloudflare Workers
+- [ ] Create GSJ geological map integration
+- [ ] Set up real-time chat with AI context awareness
+- [ ] Implement user learning progress tracking
+- [ ] Create responsive UI components with Tailwind CSS
+- [ ] Set up error boundary and error handling
+
+## Low Priority
+- [ ] Add accessibility features (ARIA labels, keyboard navigation)
+- [ ] Implement offline caching for map tiles
+- [ ] Create user preferences management
+- [ ] Add internationalization (i18n) support
+- [ ] Set up performance monitoring
+- [ ] Create comprehensive test suite
+
+## Infrastructure
+- [ ] Set up Terraform for infrastructure as code
+- [ ] Configure GitHub Actions CI/CD pipeline
+- [ ] Set up monitoring and alerting
+- [ ] Implement health check endpoints
+- [ ] Configure environment-specific deployments
+
+## Documentation
+- [ ] Create user guide for 3D terrain exploration
+- [ ] Document API specifications with OpenAPI
+- [ ] Write developer setup instructions
+- [ ] Create troubleshooting guide
+- [ ] Document deployment procedures
+
+## Technical Debt
+- [ ] Refactor legacy components to use modern patterns
+- [ ] Optimize bundle size and loading performance
+- [ ] Review and update dependencies
+- [ ] Improve TypeScript strict mode compliance
+- [ ] Clean up unused code and dependencies
+
+## Features
+- [ ] Add historical aerial photo comparison slider
+- [ ] Implement 3D building visualization
+- [ ] Create geography quiz generation
+- [ ] Add collaborative features for learning
+- [ ] Implement advanced search functionality
+- [ ] Create custom map style editor
+
+---
+Last updated: 2024-07-14
+Format: Cursor-compatible task list
